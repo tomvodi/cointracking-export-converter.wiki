@@ -2,4 +2,5 @@
 
 Here you can find the documentation on how to use the converter.
 
-1. [Getting Started](Getting Started)[Getting Started](Getting Started)
+* [Installation](Installation)
+* [Getting Started](Getting-Started)

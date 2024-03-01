@@ -1,3 +1,7 @@
+## Prerequisites
+
+Make sure you have done the steps on the [Getting Started](Getting-Started) page.
+
 ## Export CoinTracking transactions
 
 Exporting of CoinTracking transactions is easy. Just click on the "Enter Coins" menu. Then there is a "Export" button in the table header where you can choose to export only the current page of transactions or all transactions as a `.csv` file.

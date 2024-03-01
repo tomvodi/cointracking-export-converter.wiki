@@ -13,4 +13,5 @@ Download the `CoinTrackingExportConverter-amd64-installer.exe` and run it.
 ## MacOS
 
 Download the `CoinTrackingExportConverter.pkg` file and install it on your system.
+
 **The binaries for MacOS are built by github. Unfortunately, I don't own a MacOS device on which I can test them.**
